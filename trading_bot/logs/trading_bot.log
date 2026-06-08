@@ -1,0 +1,10 @@
+[2026-06-08 15:24:20,068] INFO [client.py:51]: Initializing Binance client in SANDBOX / SIMULATION MODE.
+[2026-06-08 15:24:20,072] INFO [client.py:306]: Placing BUY MARKET order for 0.005 BTCUSDT
+[2026-06-08 15:24:20,073] DEBUG [client.py:354]: [MOCK REST API] POST /fapi/v1/order | Req Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.005'}
+[2026-06-08 15:24:20,073] DEBUG [client.py:355]: [MOCK REST API] Response: {'orderId': 3485745824, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'mock_market_buy_68028', 'price': '0.00', 'avgPrice': '69250.5', 'origQty': '0.005', 'executedQty': '0.005', 'cumQty': '0.005', 'cumQuote': '346.2525', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'updateTime': 1780912460073}
+[2026-06-08 15:24:20,073] INFO [orders.py:138]: Order successfully placed. Order ID: 3485745824
+[2026-06-08 15:24:22,850] INFO [client.py:51]: Initializing Binance client in SANDBOX / SIMULATION MODE.
+[2026-06-08 15:24:22,853] INFO [client.py:306]: Placing BUY LIMIT order for 0.005 BTCUSDT
+[2026-06-08 15:24:22,853] DEBUG [client.py:354]: [MOCK REST API] POST /fapi/v1/order | Req Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.005', 'price': '65000.0', 'timeInForce': 'GTC'}
+[2026-06-08 15:24:22,853] DEBUG [client.py:355]: [MOCK REST API] Response: {'orderId': 8683065760, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'mock_limit_buy_16597', 'price': '65000.0', 'avgPrice': '0.0', 'origQty': '0.005', 'executedQty': '0.0', 'cumQty': '0.0', 'cumQuote': '0.0', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'updateTime': 1780912462853}
+[2026-06-08 15:24:22,853] INFO [orders.py:138]: Order successfully placed. Order ID: 8683065760
