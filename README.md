@@ -1,10 +1,10 @@
-# ⚡ Binance Futures Testnet Trading Bot (USDT-M)
+# Binance Futures Testnet Trading Bot (USDT-M)
 
 A clean, production-grade, and modular Python command-line application for placing orders on the Binance Futures Testnet (USDT-M). The bot features a custom REST client, robust parameter validations, automatic contract rule compliance (lot/tick size conforming), structured logging, and a built-in **high-fidelity Sandbox/Simulation Mode** to facilitate testing without requiring live credentials.
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 1. **Custom Binance REST Client**: Developed directly with `requests` (no third-party wrappers). It handles:
    - HMAC-SHA256 signature generation for signed requests.
@@ -29,7 +29,7 @@ A clean, production-grade, and modular Python command-line application for placi
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 trading_bot/
@@ -49,7 +49,7 @@ README.md              # Documentation
 
 ---
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 ### 1. Clone the repository and navigate to the project root:
 ```bash
@@ -76,7 +76,7 @@ cp .env.example .env
 
 ---
 
-## 💻 Usage Examples
+## Usage Examples
 
 The bot supports both **Interactive Mode** and **Direct CLI Commands**.
 
@@ -117,7 +117,7 @@ You can append `--mock` to any command to simulate the execution safely:
 
 ---
 
-## 📝 Logging & Verification Logs
+## Logging & Verification Logs
 
 Logs are written in detail to `trading_bot/logs/trading_bot.log`. A copy of the logs generated for one `MARKET` order and one `LIMIT` order are included in the log file:
 
@@ -136,7 +136,7 @@ Logs are written in detail to `trading_bot/logs/trading_bot.log`. A copy of the 
 
 ---
 
-## ⚙️ Assumptions & Design Choices
+## Assumptions & Design Choices
 
 1. **Base URL Config**: The base URL defaults to `https://testnet.binancefuture.com` as requested. If connectivity issues arise with this server endpoint, users can override it by setting `BINANCE_BASE_URL=https://demo-fapi.binance.com` in their `.env` file.
 2. **Clock Synchronization**: To guarantee successful signed execution, the clock offset between local time and the Binance server time is determined upon client initialization, correcting any minor clock drift in the `timestamp` parameter.
